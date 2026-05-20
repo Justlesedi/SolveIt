@@ -1,0 +1,27 @@
+[
+    {
+        "username": "Sbu",
+        "total_score": -3,
+        "games_played": 1
+    },
+    {
+        "username": "Lesedi",
+        "total_score": -23,
+        "games_played": 16
+    },
+    {
+        "username": "Hugh",
+        "total_score": -3,
+        "games_played": 1
+    },
+    {
+        "username": "Oscar",
+        "total_score": -3,
+        "games_played": 1
+    },
+    {
+        "username": "Bob",
+        "total_score": -3,
+        "games_played": 1
+    }
+]
